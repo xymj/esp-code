@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/build/config",
+                "${workspaceFolder}/managed_components/espressif__led_strip/include",
+                 "${config:idf.espIdfPath}/components/**",
+                 "${config:idf.espIdfPathWin}/components/**",
+                 "${config:idf.espIdfPathWin}/components/**",
+
+            ],
+            "defines": [],
+            "compilerPath": "/Users/liujiangtao/.espressif/tools/esp-clang/esp-18.1.2_20240912/esp-clang/bin/clang",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "macos-clang-arm64"
+        }
+    ],
+    "version": 4
+}

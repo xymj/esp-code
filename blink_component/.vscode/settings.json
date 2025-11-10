@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "led_strip.h": "c",
+        "sdkconfig.h": "c",
+        "gpio.h": "c",
+        "task.h": "c",
+        "freertos.h": "c",
+        "led_blink.h": "c"
+    }
+}

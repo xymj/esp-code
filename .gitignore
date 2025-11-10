@@ -1,0 +1,8 @@
+# Build outputs
+build/
+
+# IDE files
+
+# OS generated files
+.DS_Store
+Thumbs.db

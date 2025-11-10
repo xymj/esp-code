@@ -1,0 +1,46 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "${workspaceFolder}/build/config",
+                "${workspaceFolder}/managed_components/espressif__led_strip/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/**",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/driver/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/log/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/freertos/FreeRTOS-Kernel/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/freertos/config/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/freertos/config/include/freertos",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/soc/esp32/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/soc/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/esp_common/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/esp_system/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/esp_hw_support/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/esp_hw_support/include/soc",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/esp_hw_support/include/soc/esp32",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/hal/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/hal/esp32/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/esp_rom/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/esp_rom/esp32/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/newlib/platform_include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/xtensa/include",
+                "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf/components/xtensa/esp32/include"
+            ],
+            "defines": [
+                "ESP_PLATFORM",
+                "IDF_VER=\"v5.4.1\"",
+                "SOC_MMU_PAGE_SIZE=CONFIG_MMU_PAGE_SIZE",
+                "SOC_XTAL_FREQ_MHZ=CONFIG_XTAL_FREQ"
+            ],
+            "compilerPath": "/Users/liujiangtao/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "macos-clang-arm64",
+            "browse": {},
+            "compileCommands": "/Users/liujiangtao/Documents/stu_code/c/esp32/esp_code/blink_component/build/compile_commands.json"
+        }
+    ],
+    "version": 4
+}

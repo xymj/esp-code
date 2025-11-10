@@ -1,0 +1,11 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPath": "/Users/liujiangtao/Documents/stu_code/c/esp32/esp32-esp-idf/esp-idf",
+  "idf.toolsPath": "/Users/liujiangtao/.espressif",
+  "idf.pythonInstallPath": "/Users/liujiangtao/.espressif/python_env/idf5.4_py3.13_env/bin/python",
+  "files.associations": {
+    "freertos.h": "c",
+    "sdkconfig.h": "c",
+    "led_strip_interface.h": "c"
+  }
+}
