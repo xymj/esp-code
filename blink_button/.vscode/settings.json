@@ -4,6 +4,14 @@
         "led_blink.h": "c",
         "task.h": "c",
         "freertos.h": "c",
-        "iot_button.h": "c"
+        "iot_button.h": "c",
+        "esp_log.h": "c",
+        "stdio.h": "c",
+        "gpio.h": "c",
+        "adc.h": "c",
+        "esp_adc_cal.h": "c",
+        "dac_continuous.h": "c",
+        "ledc.h": "c",
+        "esp_vfs_fat.h": "c"
     }
 }

@@ -5,6 +5,13 @@
 #include "led_blink.h"
 #include "iot_button.h"
 
+#include "driver/adc.h"
+#include "esp_adc_cal.h"
+
+#include "driver/ledc.h"
+
+#include "esp_vfs_fat.h"
+
 static const char *TAG = "example";
 uint8_t s_led_state = 0;
 
@@ -41,7 +48,7 @@ void app_main(void)
     // 注册按键回调
     iot_button_register_cb(gpio_btn, BUTTON_SINGLE_CLICK, button_single_click_cb, NULL);
 
-    while (1)
+        while (1)
     {
         vTaskDelay(CONFIG_BLINK_PERIOD / portTICK_PERIOD_MS);
     }
